@@ -1,0 +1,201 @@
+id,title,requirements,min_experience
+j0001,Senior Software Developer,"aws, python, docker",6
+j0002,Junior DevOps Engineer,"ci/cd, ansible, docker",2
+j0003,Lead Data Scientist,"statistics, machine learning, python, r",7
+j0004,Senior Software Developer,"aws, git, docker",7
+j0005,Junior HR Specialist,"recruiting, performance management, onboarding",2
+j0006,Senior Marketing Specialist,"google analytics, content marketing, email marketing",5
+j0007,Lead DevOps Engineer,"terraform, gcp, kubernetes",8
+j0008,Senior Finance Specialist,"excel, reporting, sap",5
+j0009,Junior Software Developer,"git, python, javascript",2
+j0010,Junior Data Scientist,"python, statistics, pandas",2
+j0011,Junior Finance Specialist,"power bi, excel, accounting",1
+j0012,Senior Software Developer,"react, docker, javascript",7
+j0013,Lead Software Developer,"git, aws, python, docker",8
+j0014,Senior DevOps Engineer,"ci/cd, ansible, docker",5
+j0015,Junior Marketing Specialist,"google analytics, seo, sem",1
+j0016,Senior Data Scientist,"pandas, machine learning, sql",5
+j0017,Lead HR Specialist,"hris, recruiting, onboarding",6
+j0018,Lead DevOps Engineer,"kubernetes, gcp, terraform",8
+j0019,Senior HR Specialist,"performance management, hris, onboarding",4
+j0020,Senior Finance Specialist,"accounting, sap, reporting",4
+j0021,Senior Data Scientist,"numpy, statistics, tensorflow",4
+j0022,Junior Software Developer,"java, python, javascript",2
+j0023,Junior DevOps Engineer,"ansible, ci/cd, kubernetes",2
+j0024,Junior Data Scientist,"pandas, statistics, python",1
+j0025,Lead Marketing Specialist,"email marketing, social media, google analytics",7
+j0026,Lead HR Specialist,"employee relations, performance management, recruiting",6
+j0027,Lead Finance Specialist,"power bi, excel, financial analysis",7
+j0028,Junior Marketing Specialist,"email marketing, sem, content marketing",1
+j0029,Junior HR Specialist,"hris, recruiting, employee relations",1
+j0030,Junior Finance Specialist,"excel, power bi, financial analysis",1
+j0031,Senior Software Developer,"react, aws, javascript",6
+j0032,Senior Marketing Specialist,"sem, google analytics, seo",4
+j0033,Lead Data Scientist,"numpy, machine learning, python",7
+j0034,Junior Data Scientist,"python, numpy, pandas",2
+j0035,Lead Software Developer,"react, javascript, aws, git",6
+j0036,Senior Finance Specialist,"excel, power bi, financial analysis",4
+j0037,Junior DevOps Engineer,"gcp, docker, ansible",2
+j0038,Junior HR Specialist,"onboarding, performance management, recruiting",2
+j0039,Lead HR Specialist,"recruiting, hris, performance management",8
+j0040,Junior Marketing Specialist,"google analytics, content marketing, social media",1
+j0041,Lead Marketing Specialist,"social media, email marketing, seo",6
+j0042,Senior HR Specialist,"onboarding, hris, employee relations",5
+j0043,Lead Finance Specialist,"financial analysis, reporting, excel",8
+j0044,Senior DevOps Engineer,"terraform, ci/cd, kubernetes",4
+j0045,Lead Data Scientist,"python, sql, r",7
+j0046,Senior Data Scientist,"machine learning, statistics, tensorflow",5
+j0047,Junior Finance Specialist,"financial analysis, reporting, excel",2
+j0048,Junior Software Developer,"javascript, docker, java",2
+j0049,Lead Software Developer,"sql, docker, react, python",8
+j0050,Junior HR Specialist,"employee relations, recruiting, performance management",2
+j0051,Senior Marketing Specialist,"seo, google analytics, content marketing",4
+j0052,Lead DevOps Engineer,"gcp, azure, ansible",6
+j0053,Junior DevOps Engineer,"docker, kubernetes, terraform",2
+j0054,Senior Finance Specialist,"power bi, financial analysis, excel",5
+j0055,Lead Finance Specialist,"accounting, financial analysis, excel",6
+j0056,Junior Marketing Specialist,"social media, seo, content marketing",2
+j0057,Lead Data Scientist,"tensorflow, pandas, numpy, machine learning",7
+j0058,Senior Data Scientist,"pandas, machine learning, numpy",4
+j0059,Junior Finance Specialist,"power bi, excel, sap",1
+j0060,Senior Marketing Specialist,"content marketing, seo, google analytics",4
+j0061,Lead Software Developer,"aws, python, sql, docker",6
+j0062,Junior HR Specialist,"onboarding, employee relations, recruiting",2
+j0063,Lead HR Specialist,"employee relations, onboarding, performance management",7
+j0064,Senior HR Specialist,"onboarding, performance management, employee relations",5
+j0065,Senior DevOps Engineer,"docker, ci/cd, terraform",4
+j0066,Junior Data Scientist,"r, numpy, sql",1
+j0067,Lead Marketing Specialist,"google analytics, seo, social media",8
+j0068,Junior Software Developer,"react, python, git",2
+j0069,Lead DevOps Engineer,"docker, azure, ansible",8
+j0070,Senior HR Specialist,"recruiting, onboarding, employee relations",4
+j0071,Lead Data Scientist,"r, numpy, machine learning",7
+j0072,Junior HR Specialist,"recruiting, employee relations, performance management",1
+j0073,Senior Data Scientist,"statistics, python, pandas",5
+j0074,Senior Software Developer,"python, sql, docker",7
+j0075,Lead Finance Specialist,"reporting, financial analysis, excel",6
+j0076,Junior Marketing Specialist,"sem, google analytics, email marketing",1
+j0077,Junior Finance Specialist,"accounting, reporting, power bi",2
+j0078,Senior Finance Specialist,"excel, financial analysis, accounting",4
+j0079,Junior DevOps Engineer,"gcp, terraform, kubernetes",1
+j0080,Lead Marketing Specialist,"content marketing, google analytics, sem",7
+j0081,Lead Software Developer,"sql, java, react, git",7
+j0082,Senior Marketing Specialist,"seo, content marketing, sem",5
+j0083,Senior DevOps Engineer,"terraform, azure, kubernetes",4
+j0084,Lead HR Specialist,"recruiting, employee relations, onboarding",6
+j0085,Junior Data Scientist,"python, pandas, sql",2
+j0086,Junior Software Developer,"javascript, react, git",2
+j0087,Junior Marketing Specialist,"google analytics, content marketing, email marketing",2
+j0088,Lead Data Scientist,"tensorflow, python, statistics, pandas",6
+j0089,Senior HR Specialist,"recruiting, hris, onboarding",5
+j0090,Lead Finance Specialist,"financial analysis, sap, reporting",6
+j0091,Senior Software Developer,"react, git, sql",6
+j0092,Junior Finance Specialist,"financial analysis, reporting, excel",2
+j0093,Lead DevOps Engineer,"terraform, azure, ci/cd",6
+j0094,Junior HR Specialist,"recruiting, hris, onboarding",2
+j0095,Senior Data Scientist,"pandas, tensorflow, sql",5
+j0096,Junior DevOps Engineer,"ci/cd, docker, terraform",2
+j0097,Senior Marketing Specialist,"seo, google analytics, email marketing",5
+j0098,Lead Software Developer,"react, git, python, javascript",7
+j0099,Junior Data Scientist,"sql, python, r",2
+j0100,Senior Finance Specialist,"excel, financial analysis, power bi",4
+j0101,Lead HR Specialist,"recruiting, onboarding, employee relations",6
+j0102,Junior Software Developer,"sql, python, git",1
+j0103,Lead Data Scientist,"tensorflow, machine learning, python, sql",7
+j0104,Senior DevOps Engineer,"docker, ci/cd, kubernetes",5
+j0105,Junior Marketing Specialist,"seo, google analytics, social media",2
+j0106,Lead Finance Specialist,"excel, financial analysis, reporting",7
+j0107,Senior HR Specialist,"recruiting, onboarding, hris",4
+j0108,Lead Software Developer,"aws, docker, git, python",7
+j0109,Junior Finance Specialist,"excel, financial analysis, accounting",1
+j0110,Senior Data Scientist,"sql, machine learning, python",5
+j0111,Junior HR Specialist,"onboarding, recruiting, employee relations",1
+j0112,Lead Marketing Specialist,"seo, email marketing, google analytics",7
+j0113,Senior Marketing Specialist,"seo, sem, google analytics",4
+j0114,Junior DevOps Engineer,"docker, gcp, ci/cd",2
+j0115,Lead DevOps Engineer,"gcp, docker, ansible",8
+j0116,Senior Software Developer,"javascript, sql, react",7
+j0117,Junior Data Scientist,"python, sql, statistics",2
+j0118,Lead HR Specialist,"onboarding, performance management, employee relations",6
+j0119,Senior Finance Specialist,"power bi, sap, reporting",5
+j0120,Junior Marketing Specialist,"seo, sem, google analytics",1
+j0121,Lead Software Developer,"python, react, aws, docker",8
+j0122,Senior Data Scientist,"python, machine learning, statistics",5
+j0123,Junior Software Developer,"git, javascript, python",2
+j0124,Lead Data Scientist,"sql, python, statistics, machine learning",7
+j0125,Senior DevOps Engineer,"kubernetes, docker, gcp",4
+j0126,Junior HR Specialist,"recruiting, onboarding, employee relations",1
+j0127,Lead Finance Specialist,"financial analysis, power bi, excel",6
+j0128,Senior Marketing Specialist,"google analytics, seo, content marketing",5
+j0129,Junior Finance Specialist,"excel, financial analysis, reporting",1
+j0130,Lead Marketing Specialist,"sem, google analytics, seo",8
+j0131,Junior DevOps Engineer,"docker, ci/cd, kubernetes",2
+j0132,Senior HR Specialist,"onboarding, recruiting, hris",4
+j0133,Lead Software Developer,"python, git, javascript, aws",7
+j0134,Senior Software Developer,"sql, react, git",6
+j0135,Junior Marketing Specialist,"sem, google analytics, content marketing",2
+j0136,Lead DevOps Engineer,"gcp, terraform, docker",6
+j0137,Junior Data Scientist,"python, statistics, sql",2
+j0138,Senior Finance Specialist,"excel, reporting, financial analysis",5
+j0139,Lead HR Specialist,"recruiting, performance management, onboarding",6
+j0140,Junior HR Specialist,"recruiting, onboarding, hris",2
+j0141,Senior Data Scientist,"python, pandas, sql",4
+j0142,Junior Finance Specialist,"excel, power bi, reporting",2
+j0143,Lead Data Scientist,"python, pandas, machine learning, tensorflow",7
+j0144,Lead Marketing Specialist,"google analytics, seo, content marketing",6
+j0145,Senior Software Developer,"aws, docker, python",6
+j0146,Junior Software Developer,"git, sql, python",1
+j0147,Senior DevOps Engineer,"docker, kubernetes, ansible",5
+j0148,Junior DevOps Engineer,"kubernetes, docker, gcp",2
+j0149,Lead Finance Specialist,"excel, financial analysis, reporting",8
+j0150,Senior HR Specialist,"recruiting, onboarding, performance management",5
+j0151,Junior Data Scientist,"python, pandas, sql",1
+j0152,Lead Software Developer,"aws, python, docker, git",8
+j0153,Senior Marketing Specialist,"seo, google analytics, content marketing",4
+j0154,Junior HR Specialist,"recruiting, onboarding, hris",2
+j0155,Lead HR Specialist,"recruiting, onboarding, employee relations",7
+j0156,Senior Data Scientist,"python, machine learning, pandas",5
+j0157,Junior Software Developer,"git, javascript, sql",2
+j0158,Lead DevOps Engineer,"terraform, docker, kubernetes",6
+j0159,Junior Finance Specialist,"excel, reporting, power bi",1
+j0160,Senior Finance Specialist,"excel, financial analysis, reporting",5
+j0161,Lead Finance Specialist,"financial analysis, excel, reporting",6
+j0162,Junior DevOps Engineer,"docker, ci/cd, terraform",2
+j0163,Senior Software Developer,"python, aws, docker",7
+j0164,Lead Data Scientist,"python, machine learning, sql, pandas",8
+j0165,Junior Marketing Specialist,"seo, google analytics, content marketing",1
+j0166,Senior HR Specialist,"recruiting, onboarding, employee relations",5
+j0167,Lead Marketing Specialist,"sem, seo, google analytics",6
+j0168,Junior Data Scientist,"python, pandas, sql",1
+j0169,Lead Software Developer,"aws, python, docker, git",8
+j0170,Senior DevOps Engineer,"kubernetes, docker, terraform",5
+j0171,Junior HR Specialist,"recruiting, hris, onboarding",1
+j0172,Lead HR Specialist,"recruiting, performance management, onboarding",7
+j0173,Senior Data Scientist,"python, machine learning, sql",5
+j0174,Junior Software Developer,"git, python, javascript",2
+j0175,Lead Finance Specialist,"financial analysis, excel, reporting",8
+j0176,Senior Finance Specialist,"excel, power bi, reporting",4
+j0177,Junior Finance Specialist,"excel, financial analysis, reporting",1
+j0178,Lead Data Scientist,"python, machine learning, pandas, sql",6
+j0179,Senior Marketing Specialist,"seo, content marketing, google analytics",4
+j0180,Junior Marketing Specialist,"seo, google analytics, content marketing",2
+j0181,Lead Software Developer,"aws, python, docker, git",7
+j0182,Senior Software Developer,"python, aws, docker",6
+j0183,Junior Data Scientist,"sql, python, machine learning",1
+j0184,Lead DevOps Engineer,"terraform, docker, kubernetes",7
+j0185,Junior HR Specialist,"recruiting, onboarding, hris",1
+j0186,Senior HR Specialist,"recruiting, employee relations, onboarding",5
+j0187,Lead HR Specialist,"recruiting, onboarding, performance management",6
+j0188,Junior Data Scientist,"python, pandas, sql",2
+j0189,Senior Data Scientist,"python, machine learning, sql",4
+j0190,Lead Data Scientist,"python, machine learning, sql, pandas",8
+j0191,Junior Software Developer,"git, python, javascript",1
+j0192,Senior Software Developer,"python, aws, docker",7
+j0193,Lead Software Developer,"aws, python, docker, git",6
+j0194,Junior DevOps Engineer,"docker, terraform, ci/cd",1
+j0195,Senior DevOps Engineer,"kubernetes, docker, terraform",5
+j0196,Lead DevOps Engineer,"terraform, docker, kubernetes",7
+j0197,Junior Finance Specialist,"excel, financial analysis, reporting",2
+j0198,Senior Finance Specialist,"excel, power bi, reporting",4
+j0199,Lead Finance Specialist,"financial analysis, excel, reporting",8
+j0200,Junior Marketing Specialist,"seo, google analytics, content marketing",1

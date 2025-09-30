@@ -1,0 +1,14 @@
+[
+  {"id":"c01","name":"Ana Silva","role":"Financial Analyst","skills":["financial analysis","advanced excel","power bi"],"experience_years":6,"location":"Lisbon","bio":"6 years in financial analysis and reporting for SMEs."},
+  {"id":"c02","name":"Carlos Pereira","role":"DevOps Engineer","skills":["aws","devops","terraform","ci/cd"],"experience_years":4,"location":"Porto","bio":"Cloud infrastructure, automation, and CI/CD pipelines."},
+  {"id":"c03","name":"Marta Costa","role":"HR Consultant","skills":["recruiting","interviewing","onboarding","employer branding"],"experience_years":8,"location":"Lisbon","bio":"Senior recruitment and employer branding specialist."},
+  {"id":"c04","name":"João Alves","role":"Data Scientist","skills":["python","machine learning","pandas","sql"],"experience_years":5,"location":"Coimbra","bio":"Predictive models and data analysis for products."},
+  {"id":"c05","name":"Rui Fernandes","role":".NET Developer","skills":["c#",".net","sql","api"],"experience_years":7,"location":"Lisbon","bio":".NET backend, microservices, and API integration."},
+  {"id":"c06","name":"Sofia Gomes","role":"Cloud Consultant","skills":["azure","cloud architecture","ci/cd"],"experience_years":3,"location":"Porto","bio":"Implementation and optimization in Azure."},
+  {"id":"c07","name":"Pedro Lima","role":"Product Manager","skills":["roadmap","stakeholder","agile","prioritization"],"experience_years":6,"location":"Lisbon","bio":"Product management in startups and scaleups."},
+  {"id":"c08","name":"Helena Moreira","role":"UX Designer","skills":["ux","ui","figma","prototyping"],"experience_years":4,"location":"Braga","bio":"User-centered design and usability testing."},
+  {"id":"c09","name":"Miguel Rocha","role":"Security Analyst","skills":["security","pentest","compliance","owasp"],"experience_years":5,"location":"Porto","bio":"Application security and audits."},
+  {"id":"c10","name":"Inês Carvalho","role":"Marketing Specialist","skills":["seo","content","google ads","analytics"],"experience_years":4,"location":"Lisbon","bio":"Digital campaigns and conversion optimization."},
+  {"id":"c11","name":"Tiago Martins","role":"Fullstack Developer","skills":["react","nodejs","sql","aws"],"experience_years":5,"location":"Lisbon","bio":"Fullstack web development and deployment on AWS."},
+  {"id":"c12","name":"Beatriz Ramos","role":"Quality Analyst","skills":["testing","qa","automation","selenium"],"experience_years":6,"location":"Coimbra","bio":"QA processes and test automation."}
+]
